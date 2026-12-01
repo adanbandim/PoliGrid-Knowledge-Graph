@@ -12,3 +12,6 @@ O projeto modela 52 disciplinas como vértices dotados de propriedades (`nome`, 
 ├── Display.js      # Funções auxiliares de formatação e saída no console
 ├── Main.js         # Script principal com exemplos de carregamento e consultas
 └── package.json    # Configuração de módulos ES ("type": "module")
+
+```
+A execução e teste de funções como mostrar requisitos, matérias, relacionamentos e afins estão no Main.js com prévias de funções já definidas.
